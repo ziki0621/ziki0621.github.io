@@ -479,6 +479,15 @@ body {
     display: flex;
     gap: 24px;
     align-items: flex-start;
+    padding: 16px 0;
+    border-bottom: 0.5px solid var(--border-light);
+}
+.edu-item:first-of-type {
+    padding-top: 0;
+}
+.edu-item:last-of-type {
+    border-bottom: none;
+    padding-bottom: 0;
 }
 .edu-year {
     font-family: var(--font-mono);
@@ -486,7 +495,9 @@ body {
     font-weight: 700;
     color: var(--text-light);
     letter-spacing: 0.08em;
-    min-width: 105px;
+    min-width: 145px;
+    flex-shrink: 0;
+    white-space: nowrap;
     padding-top: 1px;
 }
 .edu-detail h3 {

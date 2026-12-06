@@ -21,7 +21,7 @@ document.querySelectorAll('.edu-item, .pub-item, .project-item, .activity-item')
 const translations = {
     en: {
         currentlyLabel: 'Currently',
-        currentlyValue: 'B.A. Linguistics & AI · PolyU',
+        currentlyValue: 'MPhil · Language Science & Technology · PolyU',
         online: 'Online',
         navAbout: 'About',
         navEducation: 'Education',
@@ -29,7 +29,7 @@ const translations = {
         navProjects: 'Projects',
         navBeyond: 'Beyond',
         aboutTitle: 'About Me',
-        aboutBody: "Nice to meet you! I'm a final-year student at The Hong Kong Polytechnic University (PolyU), double majoring in Linguistics and Artificial Intelligence. My research interests focus on how AI understands and applies human language.\n\nOutside of academics, I'm passionate about outdoor activities, writing, and playing music. I serve as first flute in the PolyU Orchestra and have performed at various music festivals and concerts.\n\nIf we share similar interests, feel free to reach out—I would be glad to connect with you!",
+        aboutBody: "Nice to meet you! I'm an MPhil student in the Department of Language Science and Technology at The Hong Kong Polytechnic University (PolyU), supervised by Prof. Emmanuele Chersoni. Previously, I received my B.A. in Linguistics & Translation with a Secondary Major in Artificial Intelligence & Data Analytics from PolyU. My research interests lie in LLM interpretability, multimodal models, and integrating cognitive science with large language models.\n\nOutside of academics, I'm passionate about outdoor activities, writing, and playing music. I serve as first flute in the PolyU Orchestra and have performed at various music festivals and concerts.\n\nIf we share similar interests, feel free to reach out—I would be glad to connect with you!",
         educationTitle: 'Education',
         university: 'The Hong Kong Polytechnic University',
         degree: 'B.A. Linguistics & Translation · AI & Data Analytics (Secondary Major)',
@@ -40,7 +40,7 @@ const translations = {
     },
     zh: {
         currentlyLabel: '目前',
-        currentlyValue: '香港理工大学 · 语言学与人工智能本科',
+        currentlyValue: '香港理工大学 · 语言科学与技术哲学硕士（MPhil）',
         online: '在线',
         navAbout: '关于',
         navEducation: '教育',
@@ -48,7 +48,7 @@ const translations = {
         navProjects: '项目',
         navBeyond: '研究之外',
         aboutTitle: '关于我',
-        aboutBody: '你好！我是香港理工大学的应届本科生，双主修语言学与人工智能。我的研究兴趣聚焦于人工智能如何理解和运用人类语言。\n\n在学术之外，我热爱户外活动、写作和音乐演奏。我担任香港理工大学管弦乐团的长笛首席，并曾参与多个音乐节和音乐会演出。\n\n如果我们有相似的兴趣，欢迎随时联系我，很高兴与你交流！',
+        aboutBody: '你好！我是香港理工大学（PolyU）语言科学与技术学系的哲学硕士（MPhil）研究生，师从 Emmanuele Chersoni 教授。此前我本科毕业于香港理工大学，主修语言学与翻译并辅修人工智能与数据分析。我的研究兴趣集中在大语言模型可解释性、多模态模型，以及认知科学与大模型的结合。\n\n在学术之外，我热爱户外活动、写作和音乐演奏。我担任香港理工大学管弦乐团的长笛首席，并曾参与多个音乐节和音乐会演出。\n\n如果我们有相似的兴趣，欢迎随时联系我，很高兴与你交流！',
         educationTitle: '教育经历',
         university: '香港理工大学',
         degree: '语言学与翻译文学士 · 人工智能与数据分析（副主修）',
