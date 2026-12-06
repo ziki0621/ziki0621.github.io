@@ -1,10 +1,7 @@
 /* ==============================================
-   Zhang Ziqi — Warm Cotton Paper & Wireframe Design
-   Design System: 護眼棉紙白 + 線框設計美學
+   Zhang Ziqi — Warm Cotton Paper Design
+   Design System: 護眼棉紙白 + Trebuchet MS
    ============================================== */
-
-/* ---------- Google Fonts ---------- */
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap');
 
 /* ---------- Design Tokens ---------- */
 :root {
@@ -21,7 +18,7 @@
     --sidebar-width: 300px;
     --content-max-width: 720px;
     --max-layout-width: 1040px;
-    --font-sans: 'Open Sans', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-sans: "Trebuchet MS", "PingFang SC", "Microsoft YaHei", Helvetica, sans-serif;
     --font-serif-cn: var(--font-sans);
     --font-serif: var(--font-sans);
     --font-mono: var(--font-sans);
@@ -111,27 +108,27 @@ body {
 }
 
 /* ==============================================
-   Wireframe Box (core card component)
+   Section Wrapper (borderless & transparent over paper texture)
    ============================================== */
 .wireframe-box {
     position: relative;
-    border: 1.5px solid var(--border);
-    padding: 2.5px;
-    box-shadow: 2px 2px 0px var(--shadow);
-    background: var(--parchment);
+    border: none;
+    padding: 0;
+    box-shadow: none;
+    background: transparent;
 }
 .wireframe-box > .wireframe-inner {
-    border: 0.5px solid var(--border);
+    border: none;
     width: 100%;
     height: 100%;
     position: relative;
-    background: var(--parchment);
+    background: transparent;
 }
 .wireframe-box.shaded {
-    background: var(--parchment-shaded);
+    background: transparent;
 }
 .wireframe-box.shaded > .wireframe-inner {
-    background: var(--parchment-shaded);
+    background: transparent;
 }
 
 /* ---------- Section Title with Diamonds ---------- */
@@ -446,23 +443,23 @@ body {
 .content {
     flex: 1;
     max-width: none;
-    padding: 36px 0 48px;
+    padding: 40px 0 48px;
     display: flex;
     flex-direction: column;
-    gap: 28px;
+    gap: 36px;
     position: relative;
     z-index: 1;
 }
 
 /* ==============================================
-   Section Cards (wireframe-box wrappers)
+   Section Cards (borderless wrappers)
    ============================================== */
 .section-card {
     width: min(var(--content-max-width), calc(100% - 64px));
     margin: 0 auto;
 }
 .section-card .card-pad {
-    padding: 24px 28px 28px;
+    padding: 6px 8px 10px;
 }
 
 /* Bio text */
@@ -602,8 +599,8 @@ body {
     letter-spacing: 0.06em;
     color: var(--text-secondary);
     padding: 2px 9px;
-    border: 1px solid var(--border);
-    background: var(--parchment);
+    border: 1px solid var(--border-light);
+    background: transparent;
 }
 .project-item h3 {
     font-size: 1.02rem;
@@ -708,8 +705,8 @@ footer {
         width: 100%;
         height: auto;
         border-right: none;
-        border-bottom: 1.5px solid var(--border);
-        box-shadow: 0px 2px 0px var(--shadow);
+        border-bottom: 0.5px solid var(--border-light);
+        box-shadow: none;
     }
     .sidebar-inner {
         padding: 36px 24px 28px;
@@ -723,14 +720,14 @@ footer {
     .content {
         max-width: 100%;
         padding: 24px 0 36px;
-        gap: 20px;
+        gap: 28px;
     }
     .section-card {
         width: auto;
-        margin: 0 16px;
+        margin: 0 20px;
     }
     .section-card .card-pad {
-        padding: 20px 18px 22px;
+        padding: 4px 0 8px;
     }
 
     .edu-item {
