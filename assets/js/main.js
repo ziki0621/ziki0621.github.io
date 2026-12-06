@@ -21,7 +21,7 @@ document.querySelectorAll('.edu-item, .pub-item, .project-item, .activity-item')
 const translations = {
     en: {
         currentlyLabel: 'Currently',
-        currentlyValue: 'MPhil · Language Science & Technology · PolyU',
+        currentlyValue: 'MPhil in Computational Linguistics · PolyU',
         online: 'Online',
         navAbout: 'About',
         navEducation: 'Education',
@@ -29,7 +29,7 @@ const translations = {
         navProjects: 'Projects',
         navBeyond: 'Beyond',
         aboutTitle: 'About Me',
-        aboutBody: "Nice to meet you! I'm an MPhil student in the Department of Language Science and Technology at The Hong Kong Polytechnic University (PolyU), supervised by Prof. Emmanuele Chersoni. Previously, I received my B.A. in Linguistics & Translation with a Secondary Major in Artificial Intelligence & Data Analytics from PolyU. My research interests lie in LLM interpretability, multimodal models, and integrating cognitive science with large language models.\n\nOutside of academics, I'm passionate about outdoor activities, writing, and playing music. I serve as first flute in the PolyU Orchestra and have performed at various music festivals and concerts.\n\nIf we share similar interests, feel free to reach out—I would be glad to connect with you!",
+        aboutBody: "Nice to meet you! I'm an MPhil student in Computational Linguistics at The Hong Kong Polytechnic University (PolyU), supervised by Prof. Emmanuele Chersoni. Building on my background in linguistics and artificial intelligence, my research explores LLM interpretability, multimodal models, and how cognitive science can inform and be studied through large language models.\n\nOutside of research, I'm passionate about outdoor activities, writing, and music. I serve as first flute in the PolyU Orchestra and have performed at various concerts and music festivals.\n\nIf we share similar interests, feel free to reach out—I'd love to connect!",
         educationTitle: 'Education',
         university: 'The Hong Kong Polytechnic University',
         degree: 'B.A. Linguistics & Translation · AI & Data Analytics (Secondary Major)',
@@ -40,7 +40,7 @@ const translations = {
     },
     zh: {
         currentlyLabel: '目前',
-        currentlyValue: '香港理工大学 · 语言科学与技术哲学硕士（MPhil）',
+        currentlyValue: '香港理工大学 · 计算语言学 MPhil',
         online: '在线',
         navAbout: '关于',
         navEducation: '教育',
@@ -48,7 +48,7 @@ const translations = {
         navProjects: '项目',
         navBeyond: '研究之外',
         aboutTitle: '关于我',
-        aboutBody: '你好！我是香港理工大学（PolyU）语言科学与技术学系的哲学硕士（MPhil）研究生，师从 Emmanuele Chersoni 教授。此前我本科毕业于香港理工大学，主修语言学与翻译并辅修人工智能与数据分析。我的研究兴趣集中在大语言模型可解释性、多模态模型，以及认知科学与大模型的结合。\n\n在学术之外，我热爱户外活动、写作和音乐演奏。我担任香港理工大学管弦乐团的长笛首席，并曾参与多个音乐节和音乐会演出。\n\n如果我们有相似的兴趣，欢迎随时联系我，很高兴与你交流！',
+        aboutBody: '你好！我是香港理工大学（PolyU）计算语言学方向的哲学硕士（MPhil）研究生，师从 Emmanuele Chersoni 教授。结合语言学与人工智能的跨学科背景，我的研究聚焦于大语言模型可解释性、多模态模型，以及认知科学与大模型的交叉探索。\n\n在学术之外，我热爱户外活动、写作和音乐演奏。我担任香港理工大学管弦乐团的长笛首席，曾参与多场音乐会和音乐节演出。\n\n如果我们有相似的兴趣，欢迎随时联系我，很高兴与你交流！',
         educationTitle: '教育经历',
         university: '香港理工大学',
         degree: '语言学与翻译文学士 · 人工智能与数据分析（副主修）',
