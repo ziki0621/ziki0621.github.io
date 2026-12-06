@@ -21,7 +21,7 @@ document.querySelectorAll('.edu-item, .pub-item, .project-item, .activity-item')
 const translations = {
     en: {
         currentlyLabel: 'Currently',
-        currentlyValue: 'MPhil in Computational Linguistics · PolyU',
+        currentlyValue: 'MPhil in Computational Linguistics, NLP · PolyU',
         online: 'Online',
         navAbout: 'About',
         navEducation: 'Education',
