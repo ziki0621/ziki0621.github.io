@@ -95,16 +95,20 @@ body {
         var(--text-primary) 18px
     );
 }
-/* Layer 4 — Soft paper edge vignette */
+/* Layer 4 — Four-corner dark-to-light gradient vignette */
 .parchment-vignette-outer {
     position: absolute;
     inset: 0;
-    box-shadow: inset 0 0 140px rgba(47, 46, 43, 0.11);
+    background:
+        radial-gradient(ellipse 42% 48% at 0% 0%, rgba(105, 97, 84, 0.28) 0%, rgba(125, 117, 104, 0.12) 45%, transparent 100%),
+        radial-gradient(ellipse 42% 48% at 100% 0%, rgba(105, 97, 84, 0.28) 0%, rgba(125, 117, 104, 0.12) 45%, transparent 100%),
+        radial-gradient(ellipse 42% 48% at 0% 100%, rgba(105, 97, 84, 0.28) 0%, rgba(125, 117, 104, 0.12) 45%, transparent 100%),
+        radial-gradient(ellipse 42% 48% at 100% 100%, rgba(105, 97, 84, 0.28) 0%, rgba(125, 117, 104, 0.12) 45%, transparent 100%);
 }
 .parchment-vignette-inner {
     position: absolute;
     inset: 0;
-    box-shadow: inset 0 0 36px rgba(47, 46, 43, 0.04);
+    background: radial-gradient(ellipse at center, transparent 58%, rgba(95, 88, 76, 0.10) 100%);
 }
 
 /* ==============================================
