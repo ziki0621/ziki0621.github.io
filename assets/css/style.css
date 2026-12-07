@@ -135,41 +135,21 @@ body {
     background: transparent;
 }
 
-/* ---------- Section Title with Diamonds ---------- */
+/* ---------- Section Title ---------- */
 .section-header {
     display: flex;
     align-items: center;
-    gap: 10px;
-    margin-bottom: 18px;
+    justify-content: center;
+    margin-bottom: 22px;
     color: var(--text-primary);
-    opacity: 0.85;
-}
-.section-header .diamond {
-    font-size: 6px;
-    line-height: 1;
-    flex-shrink: 0;
-}
-.section-header .rule {
-    height: 1px;
-    background: var(--border);
-    flex: 1;
-    opacity: 0.5;
 }
 .section-header h2 {
-    font-size: 0.85rem;
+    font-size: 0.96rem;
     font-weight: 700;
     letter-spacing: 0.16em;
     text-transform: uppercase;
+    text-align: center;
     white-space: nowrap;
-    padding: 0 2px;
-}
-.section-number {
-    font-family: var(--font-sans);
-    font-size: 0.72rem;
-    font-weight: 700;
-    color: var(--text-light);
-    letter-spacing: 0.12em;
-    margin-right: 2px;
 }
 
 /* ---------- Diamond Divider ---------- */
@@ -418,15 +398,15 @@ body {
 .side-nav {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 7px;
-    width: 160px;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
     align-self: center;
     margin-top: 28px;
 }
 .side-nav a {
     display: flex;
-    justify-content: flex-start;
+    justify-content: center;
     align-items: baseline;
     gap: 8px;
     color: var(--text-light);
