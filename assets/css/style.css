@@ -524,7 +524,6 @@ body {
     font-family: var(--font-sans);
     font-size: 0.72rem;
     font-weight: 700;
-    text-transform: uppercase;
     letter-spacing: 0.08em;
     color: var(--text-light);
     margin-bottom: 4px;
