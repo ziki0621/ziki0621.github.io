@@ -103,35 +103,35 @@ body {
     background: radial-gradient(
         circle at 50% 50%,
         transparent 0%,
-        transparent 40%,
-        rgba(90, 83, 72, 0.07) 58%,
-        rgba(76, 70, 60, 0.19) 76%,
-        rgba(64, 58, 49, 0.32) 91%,
-        rgba(52, 47, 39, 0.42) 100%
+        transparent 32%,
+        rgba(90, 83, 72, 0.10) 52%,
+        rgba(74, 68, 58, 0.26) 70%,
+        rgba(60, 54, 46, 0.44) 86%,
+        rgba(46, 41, 34, 0.58) 100%
     );
     transform-origin: center center;
     will-change: opacity, transform;
-    animation: spotlightBreathe 8s ease-in-out infinite;
+    animation: spotlightBreathe 6.5s ease-in-out infinite;
 }
 .parchment-vignette-inner {
     position: absolute;
     inset: 0;
     background: radial-gradient(
         ellipse at 50% 50%,
-        transparent 56%,
-        rgba(68, 62, 53, 0.12) 100%
+        transparent 48%,
+        rgba(62, 56, 47, 0.20) 100%
     );
     will-change: opacity;
-    animation: spotlightGlow 8s ease-in-out infinite;
+    animation: spotlightGlow 6.5s ease-in-out infinite;
 }
 @keyframes spotlightBreathe {
     0%, 100% {
         opacity: 1;
-        transform: scale(1);
+        transform: scale(0.96);
     }
     50% {
-        opacity: 0.48;
-        transform: scale(1.08);
+        opacity: 0.22;
+        transform: scale(1.16);
     }
 }
 @keyframes spotlightGlow {
@@ -139,7 +139,7 @@ body {
         opacity: 1;
     }
     50% {
-        opacity: 0.55;
+        opacity: 0.25;
     }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -416,20 +416,28 @@ body {
 /* Language switch and fixed section navigation */
 .language-toggle {
     position: fixed;
-    top: 18px;
-    right: 22px;
+    top: 20px;
+    right: 24px;
     z-index: 20;
-    border: 1px solid var(--border);
-    background: rgba(250, 249, 245, 0.92);
+    border: 1px solid var(--border-light);
+    border-radius: 999px;
+    background: rgba(250, 249, 245, 0.86);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
     color: var(--text-secondary);
-    padding: 6px 9px;
+    padding: 6px 13px;
     font-family: var(--font-sans);
-    font-size: 0.68rem;
+    font-size: 0.74rem;
     font-weight: 700;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.05em;
     cursor: pointer;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
 }
-.language-toggle span { opacity: 0.55; }
+.language-toggle:hover {
+    border-color: var(--border);
+    background: rgba(250, 249, 245, 0.96);
+}
+.language-toggle span { opacity: 0.5; }
 .language-toggle .language-toggle-active { opacity: 1; color: var(--text-primary); }
 .language-toggle-separator { margin: 0 5px; }
 

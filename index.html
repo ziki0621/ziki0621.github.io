@@ -36,6 +36,11 @@
         <div class="parchment-vignette-inner" aria-hidden="true"></div>
     </div>
 
+    <!-- Language Switch -->
+    <button type="button" class="language-toggle" aria-pressed="false" aria-label="切换为中文">
+        <span class="language-toggle-active">EN</span><span class="language-toggle-separator">/</span><span>中文</span>
+    </button>
+
     <div class="layout">
 
         <!-- ==================== Left Sidebar ==================== -->
@@ -51,7 +56,7 @@
                     </div>
                 </div>
 
-                <h1 class="sidebar-name">ZHANG ZIQI</h1>
+                <h1 class="sidebar-name" data-i18n="sidebarName">ZHANG ZIQI</h1>
 
                 <!-- Diamond Divider -->
                 <div class="diamond-divider">
@@ -62,9 +67,9 @@
 
                 <!-- Links -->
                 <div class="sidebar-links">
-                    <a href="mailto:zhangziqi.bram@gmail.com">Email</a>
+                    <a href="mailto:zhangziqi.bram@gmail.com" data-i18n="linkEmail">Email</a>
                     <span class="dot" aria-hidden="true">|</span>
-                    <a href="https://scholar.google.com/citations?user=HLZpoHoAAAAJ&hl=zh-CN&oi=sra" target="_blank">Google Scholar</a>
+                    <a href="https://scholar.google.com/citations?user=HLZpoHoAAAAJ&hl=zh-CN&oi=sra" target="_blank" data-i18n="linkScholar">Google Scholar</a>
                     <span class="dot" aria-hidden="true">|</span>
                     <a href="https://github.com/ziki0621" target="_blank">GitHub</a>
                 </div>
@@ -75,7 +80,7 @@
                     <a href="#research"><b data-i18n="navPublications">Publications</b></a>
                     <a href="#writing"><b data-i18n="navProjects">Projects</b></a>
                     <a href="#beyond"><b data-i18n="navBeyond">Beyond</b></a>
-                    <a href="files/Resume_ZhangZiqi.pdf" target="_blank"><b>CV</b></a>
+                    <a href="files/Resume_ZhangZiqi.pdf" target="_blank"><b data-i18n="navCV">CV</b></a>
                 </nav>
 
                 <!-- Status -->
@@ -119,17 +124,17 @@
                         <h2 data-i18n="educationTitle">Education</h2>
                     </div>
                     <div class="edu-item fade-in">
-                        <div class="edu-year">2027.1 - Present</div>
+                        <div class="edu-year" data-i18n="edu1Year">2027.1 - Present</div>
                         <div class="edu-detail">
                             <h3 data-i18n="university">The Hong Kong Polytechnic University</h3>
-                            <p class="edu-sub"><em>MPhil in Computational Linguistics, NLP</em><br><span class="edu-secondary">Department of Language Science and Technology &middot; Supervisor: Prof. Emmanuele Chersoni</span></p>
+                            <p class="edu-sub" data-i18n-html="edu1Sub"><em>MPhil in Computational Linguistics, NLP</em><br><span class="edu-secondary">Department of Language Science and Technology &middot; Supervisor: Prof. Emmanuele Chersoni</span></p>
                         </div>
                     </div>
                     <div class="edu-item fade-in">
                         <div class="edu-year">2022.8 - 2026.7</div>
                         <div class="edu-detail">
                             <h3 data-i18n="university">The Hong Kong Polytechnic University</h3>
-                            <p class="edu-sub"><em>B.A. Linguistics &amp; Translation</em><br><span class="edu-secondary">Secondary Major in <em>Artificial Intelligence &amp; Data Analytics</em></span></p>
+                            <p class="edu-sub" data-i18n-html="edu2Sub"><em>B.A. Linguistics &amp; Translation</em><br><span class="edu-secondary">Secondary Major in <em>Artificial Intelligence &amp; Data Analytics</em></span></p>
                         </div>
                     </div>
                 </div>
@@ -179,29 +184,29 @@
                         <h2 data-i18n="projectsTitle">Projects</h2>
                     </div>
                     <div class="project-item fade-in">
-                        <h3>Capturing Predictive Processing in Healthy Aging Using Large Language Models: An EEG-fMRI Study</h3>
-                        <p>Extracted Surprisal and Entropy features of experimental texts from LLMs and aligned log-probability features with time-locked EEG/fMRI data to explore how computational linguistic indicators predict brain predictive processing mechanisms across the lifespan and in healthy aging populations.</p>
-                        <span class="project-role">Student Research Assistant &middot; HKU &middot; Apr 2026 – Present</span>
+                        <h3 data-i18n="proj1Title">Capturing Predictive Processing in Healthy Aging Using Large Language Models: An EEG-fMRI Study</h3>
+                        <p data-i18n="proj1Desc">Extracted Surprisal and Entropy features of experimental texts from LLMs and aligned log-probability features with time-locked EEG/fMRI data to explore how computational linguistic indicators predict brain predictive processing mechanisms across the lifespan and in healthy aging populations.</p>
+                        <span class="project-role" data-i18n="proj1Role">Student Research Assistant &middot; HKU &middot; Apr 2026 – Present</span>
                     </div>
                     <div class="project-item fade-in">
-                        <h3>IntEx-Bench: Benchmark for Multi-dimensional Semantic Understanding of LLMs</h3>
-                        <p>Designed a 7,000+ entry multilingual benchmark with a dual evaluation framework — zero-shot CoT for explicit reasoning and contextual embedding extraction for implicit representation. Developed Semantic Feature-CoT and targeted supervised fine-tuning (SFT) to enhance compound word interpretability across extreme semantic distances.</p>
-                        <span class="project-role">Project Leader &middot; PolyU &middot; Oct 2025 – May 2026</span>
+                        <h3 data-i18n="proj2Title">IntEx-Bench: Benchmark for Multi-dimensional Semantic Understanding of LLMs</h3>
+                        <p data-i18n="proj2Desc">Designed a 7,000+ entry multilingual benchmark with a dual evaluation framework — zero-shot CoT for explicit reasoning and contextual embedding extraction for implicit representation. Developed Semantic Feature-CoT and targeted supervised fine-tuning (SFT) to enhance compound word interpretability across extreme semantic distances.</p>
+                        <span class="project-role" data-i18n="proj2Role">Project Leader &middot; PolyU &middot; Oct 2025 – May 2026</span>
                     </div>
                     <div class="project-item fade-in">
-                        <h3>Cantonese Spontaneous Speech Corpus &amp; Phonetics Research</h3>
-                        <p>Analyzed 40K+ interrogative and declarative sentences from Common Voice and OpenSLR. Built an automated pipeline for batch audio analysis using Python, Praat, and Montreal Forced Aligner, and applied Linear Mixed-Effects Models (LMM) for statistical analysis.</p>
-                        <span class="project-role">Project Leader &middot; PolyU &amp; HIT (Shenzhen) &middot; May 2025 – Dec 2025</span>
+                        <h3 data-i18n="proj3Title">Cantonese Spontaneous Speech Corpus &amp; Phonetics Research</h3>
+                        <p data-i18n="proj3Desc">Analyzed 40K+ interrogative and declarative sentences from Common Voice and OpenSLR. Built an automated pipeline for batch audio analysis using Python, Praat, and Montreal Forced Aligner, and applied Linear Mixed-Effects Models (LMM) for statistical analysis.</p>
+                        <span class="project-role" data-i18n="proj3Role">Project Leader &middot; PolyU &amp; HIT (Shenzhen) &middot; May 2025 – Dec 2025</span>
                     </div>
                     <div class="project-item fade-in">
-                        <h3>Curriculum Development Project for &ldquo;Techniques in Language Science&rdquo;</h3>
-                        <p>Contributed to the development and writing of the teaching plan for Techniques in Language Science (CBS4953), offered by the LST Department. Introduced interdisciplinary topics integrating cognitive linguistics with AI.</p>
-                        <span class="project-role">Student Assistant &middot; PolyU &middot; May 2025 – Jun 2025</span>
+                        <h3 data-i18n="proj4Title">Curriculum Development Project for &ldquo;Techniques in Language Science&rdquo;</h3>
+                        <p data-i18n="proj4Desc">Contributed to the development and writing of the teaching plan for Techniques in Language Science (CBS4953), offered by the LST Department. Introduced interdisciplinary topics integrating cognitive linguistics with AI.</p>
+                        <span class="project-role" data-i18n="proj4Role">Student Assistant &middot; PolyU &middot; May 2025 – Jun 2025</span>
                     </div>
                     <div class="project-item fade-in">
-                        <h3>Intelligent Health Monitoring System (Multimodal LLMs)</h3>
-                        <p>Designed an intelligent elderly care system integrating NLP, speech recognition, speech synthesis, and computer vision. Advanced to the Hong Kong Regional Finals of the China International College Students' Innovation Competition 2024.</p>
-                        <span class="project-role">Project Member &middot; CUHK &amp; PolyU &middot; May 2024 – Sep 2024</span>
+                        <h3 data-i18n="proj5Title">Intelligent Health Monitoring System (Multimodal LLMs)</h3>
+                        <p data-i18n="proj5Desc">Designed an intelligent elderly care system integrating NLP, speech recognition, speech synthesis, and computer vision. Advanced to the Hong Kong Regional Finals of the China International College Students' Innovation Competition 2024.</p>
+                        <span class="project-role" data-i18n="proj5Role">Project Member &middot; CUHK &amp; PolyU &middot; May 2024 – Sep 2024</span>
                     </div>
                 </div>
             </div>
@@ -213,26 +218,26 @@
                         <h2 data-i18n="beyondTitle">Beyond Research</h2>
                     </div>
                     <div class="project-item fade-in">
-                        <h3>First Flute — PolyU Orchestra</h3>
-                        <p>Tsinghua-PolyU joint concert soloist &middot; HKGNA 2024 Hong Kong New Generation Music Festival</p>
-                        <span class="project-role">First Flute &middot; Sep 2023 – Present</span>
+                        <h3 data-i18n="beyond1Title">First Flute — PolyU Orchestra</h3>
+                        <p data-i18n="beyond1Desc">Tsinghua-PolyU joint concert soloist &middot; HKGNA 2024 Hong Kong New Generation Music Festival</p>
+                        <span class="project-role" data-i18n="beyond1Role">First Flute &middot; Sep 2023 – Present</span>
                     </div>
                     <div class="project-item fade-in">
-                        <h3>Teaching People to Use AI: Service Learning in Cambodia</h3>
-                        <p>Teaching primary school students in Cambodia AI tools &amp; basic coding with Scratch and Google Teachable Machine</p>
-                        <span class="project-role">Team Leader &middot; Sep 2025 – Jan 2026</span>
+                        <h3 data-i18n="beyond2Title">Teaching People to Use AI: Service Learning in Cambodia</h3>
+                        <p data-i18n="beyond2Desc">Teaching primary school students in Cambodia AI tools &amp; basic coding with Scratch and Google Teachable Machine</p>
+                        <span class="project-role" data-i18n="beyond2Role">Team Leader &middot; Sep 2025 – Jan 2026</span>
                     </div>
                     <div class="project-item fade-in">
-                        <h3>Southeast University Summer Research Camp</h3>
-                        <p>Completed studies, field trips, and research activities on economics, history, and culture at Southeast University</p>
-                        <span class="project-role">Participant &middot; Jun 2024 – Jul 2024</span>
+                        <h3 data-i18n="beyond3Title">Southeast University Summer Research Camp</h3>
+                        <p data-i18n="beyond3Desc">Completed studies, field trips, and research activities on economics, history, and culture at Southeast University</p>
+                        <span class="project-role" data-i18n="beyond3Role">Participant &middot; Jun 2024 – Jul 2024</span>
                     </div>
                 </div>
             </div>
 
             <!-- Footer -->
             <footer>
-                &copy; 2026 Zhang Ziqi &middot; <span id="busuanzi_value_site_pv"></span> visits
+                <span data-i18n="footerCopy">&copy; 2026 Zhang Ziqi</span> &middot; <span id="busuanzi_value_site_pv"></span> <span data-i18n="footerVisits">visits</span>
             </footer>
 
         </main>
