@@ -51,6 +51,7 @@ body {
     pointer-events: none;
     z-index: 0;
     background: var(--parchment);
+    overflow: hidden;
 }
 /* Layer 1 — Fractal stains / cloud unevenness */
 .parchment-stains {
@@ -95,28 +96,57 @@ body {
         var(--text-primary) 18px
     );
 }
-/* Layer 4 — Center-spotlight concave vignette shadow */
+/* Layer 4 — Breathing center-spotlight concave vignette shadow */
 .parchment-vignette-outer {
     position: absolute;
     inset: 0;
     background: radial-gradient(
         circle at 50% 50%,
         transparent 0%,
-        transparent 44%,
-        rgba(90, 83, 72, 0.06) 62%,
-        rgba(76, 70, 60, 0.16) 78%,
-        rgba(64, 58, 49, 0.28) 92%,
-        rgba(54, 49, 41, 0.36) 100%
+        transparent 40%,
+        rgba(90, 83, 72, 0.07) 58%,
+        rgba(76, 70, 60, 0.19) 76%,
+        rgba(64, 58, 49, 0.32) 91%,
+        rgba(52, 47, 39, 0.42) 100%
     );
+    transform-origin: center center;
+    will-change: opacity, transform;
+    animation: spotlightBreathe 8s ease-in-out infinite;
 }
 .parchment-vignette-inner {
     position: absolute;
     inset: 0;
     background: radial-gradient(
         ellipse at 50% 50%,
-        transparent 58%,
-        rgba(68, 62, 53, 0.10) 100%
+        transparent 56%,
+        rgba(68, 62, 53, 0.12) 100%
     );
+    will-change: opacity;
+    animation: spotlightGlow 8s ease-in-out infinite;
+}
+@keyframes spotlightBreathe {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.48;
+        transform: scale(1.08);
+    }
+}
+@keyframes spotlightGlow {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.55;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .parchment-vignette-outer,
+    .parchment-vignette-inner {
+        animation: none;
+    }
 }
 
 /* ==============================================
