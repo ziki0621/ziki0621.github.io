@@ -69,8 +69,8 @@ const translations = {
         footerVisits: 'visits'
     },
     zh: {
-        pageTitle: '张子琦 — Zhang Ziqi',
-        sidebarName: '张子琦',
+        pageTitle: '张子奇 — Zhang Ziqi',
+        sidebarName: '张子奇',
         linkEmail: '邮箱',
         linkScholar: '谷歌学术',
         online: '在线',
@@ -114,7 +114,7 @@ const translations = {
         beyond3Title: '东南大学暑期研学营',
         beyond3Desc: '在东南大学完成经济、历史与文化相关的课程学习、实地调研与研究活动',
         beyond3Role: '营员 · 2024.6 – 2024.7',
-        footerCopy: '© 2026 张子琦',
+        footerCopy: '© 2026 张子奇',
         footerVisits: '次访问'
     }
 };

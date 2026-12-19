@@ -96,57 +96,44 @@ body {
         var(--text-primary) 18px
     );
 }
-/* Layer 4 — Breathing center-spotlight concave vignette shadow */
+/* Layer 4 — Pure opacity-crossfade center-spotlight concave vignette (zero transform, zero edge gap) */
 .parchment-vignette-outer {
     position: absolute;
-    inset: -8%;
+    inset: 0;
     background: radial-gradient(
-        circle at 50% 50%,
+        ellipse 82% 82% at 50% 50%,
         transparent 0%,
-        transparent 30%,
-        rgba(90, 83, 72, 0.08) 46%,
-        rgba(74, 68, 58, 0.24) 64%,
-        rgba(58, 52, 44, 0.42) 78%,
-        rgba(46, 41, 34, 0.56) 90%,
-        rgba(46, 41, 34, 0.56) 100%
+        transparent 48%,
+        rgba(86, 79, 68, 0.08) 72%,
+        rgba(64, 58, 49, 0.22) 100%
     );
-    transform-origin: center center;
-    will-change: opacity, transform;
-    animation: spotlightBreathe 6.5s ease-in-out infinite;
 }
 .parchment-vignette-inner {
     position: absolute;
     inset: 0;
     background: radial-gradient(
-        ellipse at 50% 50%,
-        transparent 48%,
-        rgba(62, 56, 47, 0.20) 100%
+        ellipse 72% 72% at 50% 50%,
+        transparent 0%,
+        transparent 34%,
+        rgba(84, 77, 66, 0.12) 58%,
+        rgba(64, 58, 49, 0.28) 80%,
+        rgba(46, 41, 34, 0.44) 100%
     );
     will-change: opacity;
-    animation: spotlightGlow 6.5s ease-in-out infinite;
+    animation: spotlightBreathe 6.5s ease-in-out infinite;
 }
 @keyframes spotlightBreathe {
     0%, 100% {
         opacity: 1;
-        transform: scale(1);
     }
     50% {
-        opacity: 0.25;
-        transform: scale(1.18);
-    }
-}
-@keyframes spotlightGlow {
-    0%, 100% {
-        opacity: 1;
-    }
-    50% {
-        opacity: 0.25;
+        opacity: 0;
     }
 }
 @media (prefers-reduced-motion: reduce) {
-    .parchment-vignette-outer,
     .parchment-vignette-inner {
         animation: none;
+        opacity: 0.6;
     }
 }
 
@@ -420,25 +407,21 @@ body {
     top: 20px;
     right: 24px;
     z-index: 20;
-    border: 1px solid var(--border-light);
-    border-radius: 999px;
-    background: rgba(250, 249, 245, 0.86);
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
+    border: none;
+    background: transparent;
     color: var(--text-secondary);
-    padding: 6px 13px;
+    padding: 4px 6px;
     font-family: var(--font-sans);
-    font-size: 0.74rem;
+    font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.05em;
     cursor: pointer;
-    transition: border-color 0.2s ease, background-color 0.2s ease;
+    transition: color 0.2s ease, opacity 0.2s ease;
 }
 .language-toggle:hover {
-    border-color: var(--border);
-    background: rgba(250, 249, 245, 0.96);
+    color: var(--text-primary);
 }
-.language-toggle span { opacity: 0.5; }
+.language-toggle span { opacity: 0.48; }
 .language-toggle .language-toggle-active { opacity: 1; color: var(--text-primary); }
 .language-toggle-separator { margin: 0 5px; }
 
