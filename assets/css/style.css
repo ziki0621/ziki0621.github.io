@@ -99,15 +99,16 @@ body {
 /* Layer 4 — Breathing center-spotlight concave vignette shadow */
 .parchment-vignette-outer {
     position: absolute;
-    inset: 0;
+    inset: -8%;
     background: radial-gradient(
         circle at 50% 50%,
         transparent 0%,
-        transparent 32%,
-        rgba(90, 83, 72, 0.10) 52%,
-        rgba(74, 68, 58, 0.26) 70%,
-        rgba(60, 54, 46, 0.44) 86%,
-        rgba(46, 41, 34, 0.58) 100%
+        transparent 30%,
+        rgba(90, 83, 72, 0.08) 46%,
+        rgba(74, 68, 58, 0.24) 64%,
+        rgba(58, 52, 44, 0.42) 78%,
+        rgba(46, 41, 34, 0.56) 90%,
+        rgba(46, 41, 34, 0.56) 100%
     );
     transform-origin: center center;
     will-change: opacity, transform;
@@ -127,11 +128,11 @@ body {
 @keyframes spotlightBreathe {
     0%, 100% {
         opacity: 1;
-        transform: scale(0.96);
+        transform: scale(1);
     }
     50% {
-        opacity: 0.22;
-        transform: scale(1.16);
+        opacity: 0.25;
+        transform: scale(1.18);
     }
 }
 @keyframes spotlightGlow {
